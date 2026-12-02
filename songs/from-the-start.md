@@ -1,5 +1,4 @@
 ---
-layout: base.html
 title: from the start 
 ---
 

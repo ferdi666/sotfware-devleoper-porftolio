@@ -6,6 +6,8 @@ links:
     text: personal projects
   - url: /songs/
     text: favorite songs
+  - url: /blogs/
+    text: blogs
   - url: https://github.com/ferdi666
     text: github
 ---

@@ -1,5 +1,4 @@
 ---
-layout: base.html
 title: never gonna give you up
 ---
 
