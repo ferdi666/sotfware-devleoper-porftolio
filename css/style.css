@@ -3,6 +3,7 @@ header {
 }
 
 body {
+  background: #F6EEE3;
   min-height: 100vh;
   display: flex;
   flex-direction: column;
