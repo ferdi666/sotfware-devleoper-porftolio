@@ -1,9 +1,10 @@
 ---
 layout: base.html
-title: Blog 1
+title: Never gonna give you up
 ---
 
 ## Never gonna give you up
+*Rick Astley*
 
 We're no strangers to love
 You know the rules and so do I

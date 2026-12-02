@@ -1,4 +1,4 @@
 {
-  "layout": "projects.html",
+  "layout": "base.html",
   "tags": "projects"
 }

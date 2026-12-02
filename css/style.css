@@ -6,8 +6,11 @@ body {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
+  justify-content: center;
   margin: 0;
   padding: 1rem;
+  box-sizing: border-box;
+  text-align: center;
 }
 
 main {
@@ -15,14 +18,29 @@ main {
   width: 100%;
   max-width: 40rem;
   margin: 0 auto;
-  flex: 1;
-  text-align: center;
 }
 
 main p {
   margin: 0 0 1.5rem;
 }
 
-footer {
-  text-align: center;
+.marquee {
+  width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.marquee span {
+  display: inline-block;
+  padding-left: 100%;
+  animation: scroll-left 30s linear infinite;
+}
+
+@keyframes scroll-left {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-100%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee span { animation: none; }
 }

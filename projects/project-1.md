@@ -1,5 +1,7 @@
 ---
-title: Veterinary app
+title: appointment system
 ---
 
-## NestJS appointment system for small clinics
+## Veterinary appointment system
+--- 
+NestJS appointment system for small clinics

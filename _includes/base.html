@@ -10,9 +10,6 @@
   <body>
     <main>
       {{ content }}
-      {% for link in links %}
-        <a href="{{ link.url }}">{{ link.text }}</a>
-      {% endfor %}
     </main>
     {% include "footer.html" %}
   </body>

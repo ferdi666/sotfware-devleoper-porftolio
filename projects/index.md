@@ -1,6 +1,5 @@
 ---
 eleventyExcludeFromCollections: true
-layout: base.html
 title: Projects
 ---
 

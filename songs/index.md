@@ -1,8 +1,10 @@
 ---
 eleventyExcludeFromCollections: true
-layout: directory.html
 title: Songs
-links:
-  - url: /songs/song-1/
-    text: Never gonna give you up
 ---
+
+## Songs 
+
+{% for song in collections.songs reversed %}
+  <a href="{{ song.url }}">{{ song.data.title }}</a>
+{% endfor %}
